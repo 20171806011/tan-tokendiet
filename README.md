@@ -22,7 +22,7 @@ Measured directly against upstream official MCP reference servers ([full methodo
 | `mcp-server-time` | 3 | 354 | 213 (**-39.8%**) | 213 (**-39.8%**) | ✅ 100% |
 | `mcp-server-fetch` | 1 | 257 | 189 (**-26.5%**) | 189 (**-26.5%**) | ✅ 100% |
 | `mcp-server-sequentialthinking` | 1 | 294 | 234 (**-20.4%**) | 66 (**-77.6%**) | ✅ 100% |
-| **Combined 6-Server Stack** | **44** | **5,840** | **4,074 (-30.2%)** | **2,962 (-49.3%)** | **✅ All 44 Passed** |
+| **Combined 6-Server Stack** *(merged 44-tool bundle)* | **44** | **5,840** *(sum 5,857)* | **4,074 (-30.2%)** | **2,962 (-49.3%)** | **✅ All 44 Passed** |
 
 > **Why Prompt-Cache Safety Matters More Than Raw Token Count:** Recent coding agents (e.g. Claude Code) write 1-hour TTL prompt caches billed at **2.0× input** (vs 1.25× for 5-minute TTL). A single dynamic timestamp, UUID, or non-deterministic tool order silently turns a 90% cached-read discount into repeated 2.0× cache writes. TokenDiet flags all cache-busters (`TD005` / `TD006`) and enforces deterministic JSON sorting.
 
